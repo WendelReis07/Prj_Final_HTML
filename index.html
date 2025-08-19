@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu portfólio</title>
+</head>
+
+<body>
+    <header class="container text-center">
+        <img src="img/avatar.png" alt="avatar do Wendel" class="rounded-circle" width="150" height="150"
+            srcset="">
+        <p class="lead">Eu sou Wendel</p>
+        <h1>Eu sou um estudante </h1>
+        <p>Sou um estudante bem focado, faço curso técnico em desenvolvimento de sistemas e sou apaixonado por esportes!</p>
+        <p>Minhas habilidades</p>
+        <div>
+            <p class="badge bg-secondary">HTML</p>
+            <p class="badge bg-secondary">CSS</p>
+            <p class="badge bg-secondary">JavaScript</p>
+            
+        </div>
+    </header>
+    <main class="container mt-5">
+        <h2>Meus projetos</h2>
+        <div class="row">
+            <!-- Projeto 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/prj1.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">SchedulAI: Gerenciador de Treinos com IA Simples</h5>
+                        <p class="card-text"><br> aplicativo web ou mobile que permite ao usuário criar e agendar suas rotinas de treino. A funcionalidade principal é um módulo de "IA simples" que sugere variações de exercícios com base no histórico do usuário e nos treinos mais populares. A interface é limpa e intuitiva. O projeto utiliza um banco de dados simples para armazenar as informações dos treinos e dos usuários. O foco é demonstrar habilidades em UI/UX, gerenciamento de estado (para a rotina de treinos) e integração com uma lógica de sugestão básica.</br>
+
+
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal1">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Projeto 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/prj2.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">Stat Tracker Pro: Painel de Estatísticas de Futebol Amador</h5>
+                        <p class="card-text">Um painel de controle (dashboard) online onde o usuário pode registrar e visualizar estatísticas de jogos de futebol amador. O usuário pode adicionar times, jogadores, e registrar dados como gols, assistências, cartões e presença em jogos. O sistema gera gráficos e tabelas com as estatísticas dos jogadores e dos times ao longo da temporada. O projeto é ideal para exibir proficiência em visualização de dados (usando bibliotecas como D3.js ou Chart.js), manipulação de dados em uma API RESTful e desenvolvimento de backend para persistência de dados.</p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal2">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="img/prj3.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <div class="card-body">
+                        <h5 class="card-title">MoveSync: Plataforma de Desafios de Corrida Virtual
+                        </h5>
+                        <p class="card-text">Um projeto de página web para a criação de desafios de corrida virtual. Os usuários podem se inscrever para desafios (por exemplo, "Corra 10km em uma semana") e registrar seus tempos e distâncias. A plataforma exibe um placar de líderes (leaderboard) para cada desafio. O projeto é um ótimo exemplo para mostrar o uso de APIs de geolocalização (para validar a distância), gerenciamento de usuários e autenticação, e a criação de uma interface de usuário interativa e competitiva. Demonstra também a capacidade de desenvolver um aplicativo que combina tecnologia e motivação para a prática esportiva.
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal3">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal 1 -->
+    <div class="modal" id="modal1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">SchedulAI: Gerenciador de Treinos com IA Simples</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Este projeto é um gerenciador de rotinas de treino, ideal para um público que busca organização e motivação para se exercitar. No coração do SchedulAI, o usuário pode cadastrar seu treino diário, especificando os exercícios, repetições, séries e o tempo de descanso. A grande inovação, e o diferencial para o seu portfólio, é a implementação de um módulo de "IA Simples"..</p>
+                    <p>A estrutura do site é baseada em HTML, que define a semântica e o layout do conteúdo,
+                        enquanto o CSS é usado para estilizar a página visualmente, incluindo cores, tipografia e a
+                        disposição dos elementos.</p>
+                    <p>Esta funcionalidade não é uma inteligência artificial complexa com aprendizado de máquina, mas sim um sistema de regras e lógica de sugestão que simula o comportamento de uma IA. Por exemplo, se o usuário frequentemente treina pernas e glúteos em um dia específico, o sistema pode sugerir variações de agachamentos ou elevação pélvica. Se o usuário estiver há muito tempo sem treinar um grupo muscular, o sistema pode lembrá-lo e sugerir exercícios para essa área..</p>
+                    <p>O SchedulAI seria desenvolvido como um aplicativo web responsivo, garantindo que possa ser acessado tanto em computadores quanto em dispositivos móveis. As tecnologias de front-end poderiam incluir React ou Vue.js, enquanto o back-end poderia ser construído com Node.js e um banco de dados relacional como PostgreSQL para armazenar as informações dos usuários, exercícios e rotinas de treino..</p>
+                    <img src="img/prj1.png" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto de uma biblioteca online">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://femascheti.github.io/minhas-leituras/">Ver projeto ao vivo</a>
+                    <a href="https://github.com/femascheti/minhas-leituras">Ver código do projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal 2 -->
+    <div class="modal" id="modal2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Stat Tracker Pro: Painel de Estatísticas de Futebol Amador</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>O Stat Tracker Pro é um projeto de painel de controle (dashboard) focado em estatísticas esportivas, perfeito para quem gosta de futebol amador e quer uma forma organizada de acompanhar o desempenho de seus times e amigos. A aplicação permite a criação de campeonatos e a inserção de dados de cada partida, incluindo gols, assistências, cartões amarelos e vermelhos, além de informações de presença dos jogadores..
+                    </p>
+                    <p>A interface do painel seria visualmente atrativa, com gráficos e tabelas dinâmicas. O usuário poderia, por exemplo, visualizar um gráfico de barras mostrando a quantidade de gols de cada jogador ao longo do campeonato, ou um gráfico de pizza que represente a distribuição de assistências entre os membros do time. Isso demonstra não apenas sua habilidade em criar uma interface limpa e funcional, mas também em manipular dados e transformá-los em informações úteis e visuais..</p>
+                    <p>Tecnicamente, este projeto poderia utilizar uma biblioteca de visualização de dados como Chart.js ou D3.js no front-end para renderizar os gráficos. O back-end seria construído com uma API RESTful para gerenciar as requisições de dados, e um banco de dados (como MongoDB para flexibilidade, ou MySQL para estrutura) para armazenar as estatísticas dos jogos. O sistema de autenticação de usuários também seria um componente crucial do projeto..</p>
+                    
+                    <img src="img/prj2.png" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto de uma biblioteca online">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://femascheti.github.io/tecnicas-computacionais-refletindo-sobre-ia/">Ver projeto ao
+                        vivo</a>
+                    <a href="https://github.com/femascheti/tecnicas-computacionais-refletindo-sobre-ia">Ver código do
+                        projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal" id="modal3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">MoveSync: Plataforma de Desafios de Corrida Virtual</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>O MoveSync é uma plataforma de desafios de corrida virtual, projetada para motivar e engajar corredores de todos os níveis. Os usuários podem participar de desafios criados por outros membros da comunidade (por exemplo, "Corra 50km em um mês") ou criar seus próprios desafios. A principal funcionalidade é o registro das distâncias e tempos de corrida, que são atualizados em um placar de líderes (leaderboard)..</p>
+                    <p>Para garantir a precisão e autenticidade dos dados, a plataforma poderia integrar uma API de geolocalização ou de aplicativos de corrida populares, permitindo que os usuários sincronizem suas corridas registradas em seus dispositivos (como relógios GPS ou aplicativos de celular)..</p>
+                    <p>O projeto seria uma ótima demonstração de habilidades em desenvolvimento web full-stack, incluindo a criação de um sistema robusto de gerenciamento de usuários e autenticação, uma interface de usuário interativa e a comunicação entre o front-end e o back-end para atualizar o placar em tempo real. Além disso, a capacidade de integrar APIs de terceiros é uma habilidade valiosa em qualquer portfólio de desenvolvedor. A plataforma também poderia ter funcionalidades sociais, como a possibilidade de curtir ou comentar as corridas de outros participantes, o que adicionaria um toque de comunidade ao projeto..</p>
+                    <img src="img/prj3.png" alt="Projeto 3" class="img-fluid w-100">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://scratch.mit.edu/projects/951732825/">Ver projeto ao vivo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="container py-5">
+        <h2>Entre em contato</h2>
+        <div>
+            <i class="bi bi-github"></i>
+            <a href="https://github.com/femascheti">GitHub</a>
+        </div>
+        <p class="my-5 text-center"> Produzido por Wendel Reis</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
